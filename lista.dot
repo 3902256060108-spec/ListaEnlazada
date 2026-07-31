@@ -1,0 +1,8 @@
+digraph Lista {
+rankdir=LR;
+node [shape=record, style=filled, fillcolor=lightblue];
+
+Nodo0 [label="{ID: 101|Nombre: Juan}"];
+Nodo0 -> Nodo1;
+Nodo1 [label="{ID: 103|Nombre: luis}"];
+}
